@@ -26,4 +26,4 @@ Array.from(buttons).forEach((item) => {
 
     })
 
-})
+})     
